@@ -1,6 +1,6 @@
 # reduce-ai-flavor-zh · 中文写作降 AI 味
 
-一个 Claude skill，用于润色中文文章、去掉典型的「AI 味」：
+这个写作技能可以在 Codex 和 Claude 中使用，适合处理中文稿件里的这些问题：
 
 - 大词空话（颠覆 / 赋能 / 底层逻辑）
 - 被动句过多、主语模糊
@@ -29,6 +29,14 @@
 
 ## 安装
 
+[下载技能 ZIP 包](https://github.com/xiaoqing-dev/reduce-ai-flavor-zh/releases/latest/download/reduce-ai-flavor-zh.zip)
+
+### Codex
+
+把下面这句话发给 Codex：
+
+> 请帮我安装这个中文写作技能：https://github.com/xiaoqing-dev/reduce-ai-flavor-zh/tree/main/skills/reduce-ai-flavor-zh
+
 ### Claude Code
 
 把 `skills/reduce-ai-flavor-zh/` 复制到你的 skills 目录：
@@ -45,7 +53,7 @@ cp -r skills/reduce-ai-flavor-zh .claude/skills/
 
 ### Claude.ai / Claude 桌面版
 
-在 Settings → Capabilities → Skills 中上传 `skills/reduce-ai-flavor-zh/` 文件夹（或将其打包为 zip 上传）。
+在技能设置中上传上面的 ZIP 包即可。
 
 ## 使用
 
